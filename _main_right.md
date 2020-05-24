@@ -1,0 +1,1 @@
+* [Главная](https://github.com/karakushan/f-shop/wiki)
